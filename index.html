@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light" data-wireframe="styled" data-notes="on">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmpereLink — Interactive Functioning Wireframe</title>
+  <script>
+    // Pre-paint theme & direction restore (no flash)
+    (function () {
+      try {
+        var raw = localStorage.getItem("amperelink_wireframe_v1");
+        if (raw) {
+          var s = JSON.parse(raw);
+          if (s && s.ui) {
+            document.documentElement.setAttribute("data-theme", s.ui.theme || "light");
+            document.documentElement.setAttribute("data-wireframe", s.ui.wireframe || "styled");
+            document.documentElement.setAttribute("data-notes", s.ui.showNotes === false ? "off" : "on");
+            document.documentElement.setAttribute("lang", s.ui.lang || "en");
+            document.documentElement.setAttribute("dir", s.ui.lang === "ar" ? "rtl" : "ltr");
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app-root"></div>
+  <div id="modal-root"></div>
+  <div id="toast-container" class="toast-container no-print"></div>
+
+  <!-- Classic scripts (no ES modules) so double-clicking file://index.html works 100% offline -->
+  <script src="i18n.js"></script>
+  <script src="planner.js"></script>
+  <script src="data.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
