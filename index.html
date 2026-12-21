@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-theme="light" data-wireframe="styled" data-notes="on">
+<html lang="en" dir="ltr" data-theme="light" data-wireframe="styled" data-notes="off">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AmpereLink — Interactive Functioning Wireframe</title>
+  <title>AmperLink — Neighborhood Power &amp; Digital kWh Platform</title>
+  <link rel="icon" type="image/png" href="assets/fav_icon.png">
   <script>
-    // Pre-paint theme & direction restore (no flash)
+    // Pre-paint theme & direction restore (prevents FOUC / theme flash)
     (function () {
       try {
         var raw = localStorage.getItem("amperelink_wireframe_v1");
@@ -14,7 +15,7 @@
           if (s && s.ui) {
             document.documentElement.setAttribute("data-theme", s.ui.theme || "light");
             document.documentElement.setAttribute("data-wireframe", s.ui.wireframe || "styled");
-            document.documentElement.setAttribute("data-notes", s.ui.showNotes === false ? "off" : "on");
+            document.documentElement.setAttribute("data-notes", s.ui.showNotes ? "on" : "off");
             document.documentElement.setAttribute("lang", s.ui.lang || "en");
             document.documentElement.setAttribute("dir", s.ui.lang === "ar" ? "rtl" : "ltr");
           }
@@ -22,14 +23,16 @@
       } catch (e) {}
     })();
   </script>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div id="app-root"></div>
   <div id="modal-root"></div>
-  <div id="toast-container" class="toast-container no-print"></div>
+  <div id="toast-container" class="toast-container no-print" aria-live="polite"></div>
 
-  <!-- Classic scripts (no ES modules) so double-clicking file://index.html works 100% offline -->
+  <!-- Classic scripts (zero ES module CORS issues on file:// and GitHub Pages) -->
+  <script src="icons.js"></script>
   <script src="i18n.js"></script>
   <script src="planner.js"></script>
   <script src="data.js"></script>

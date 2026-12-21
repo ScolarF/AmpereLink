@@ -398,7 +398,7 @@ AL.createSeedData = function () {
       lang: "en",              // en | ar
       theme: "light",          // light | dark
       wireframe: "styled",     // styled | blueprint
-      showNotes: true,
+      showNotes: false,
       phoneFrame: true,
       aiSimulateMode: "ai",    // ai | fallback (presenter toggle to demo Gemini vs offline)
       adminPage: "dashboard",
