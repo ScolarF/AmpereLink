@@ -38,8 +38,8 @@ AL.createSeedData = function () {
   var rng = makeRng(20261220);
 
   var admins = [
-    { id: 1, name: "Nabil Sarkis", email: "admin@amperelink.com", password: "Admin@123", is_main: 1, created_at: "2025-11-01 09:00" },
-    { id: 2, name: "Maya Farah", email: "maya@amperelink.com", password: "Admin@123", is_main: 0, created_at: "2026-01-12 11:30" }
+    { id: 1, name: "Mohammad Saad", email: "admin@amperelink.com", password: "Admin@123", is_main: 1, created_at: "2025-11-01 09:00" },
+    { id: 2, name: "Nour Hanafi", email: "nour@amperelink.com", password: "Admin@1234", is_main: 0, created_at: "2026-01-12 11:30" }
   ];
 
   var owners = [
