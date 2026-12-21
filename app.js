@@ -1150,7 +1150,7 @@ function renderOwnerDashboard(owner) {
       kpiCard("Open Arrears", money(outstanding), "Active non-carried bills", "alert-triangle", "red") +
     '</div>' +
     '<div class="card mb-3"><div class="flex-between mb-1"><span class="section-label">Meter Reading Progress</span><span class="tabular muted">' + readCnt + ' / ' + subs.length + ' meters (' + pct + '%)</span></div><div class="progress-track"><div class="progress-fill" style="width:' + pct + '%"></div></div></div>' +
-    '<div class="card mb-3"><div class="card-header"><h3 class="card-title">12-Month Billed vs. Collected (USD)</h3><span class="muted mono" style="font-size:11.5px">USD · 12 CYCLES</span></div><div class="chart-box"><canvas id="owner-chart"></canvas><div class="chart-tooltip" id="owner-chart-tip"></div></div></div>' +
+    '<div class="card mb-3"><div class="card-header"><h3 class="card-title">' + e(t("owner_chart_12m")) + '</h3><span class="muted mono" style="font-size:11.5px">USD · 12 CYCLES</span></div><div class="chart-box"><canvas id="owner-chart"></canvas><div class="chart-tooltip" id="owner-chart-tip"></div></div></div>' +
     '<div class="card"><div class="card-header"><h3 class="card-title">Recent Settlements</h3></div><div class="table-wrap"><table><thead><tr><th>Receipt</th><th>Subscriber</th><th>Amount</th><th>Method</th><th>Collected By</th><th>Timestamp</th></tr></thead><tbody>' + recentPays + '</tbody></table></div></div>';
 }
 

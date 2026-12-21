@@ -114,6 +114,7 @@ AL.I18N = {
     nav_my_home: "My Home",
     current_bill: "Current Statement",
     history_12m: "12-Month Consumption & Billing History",
+    owner_chart_12m: "Billed vs. Collected — 12-Month Ledger (USD)",
 
     // AI Timeline & Labels
     tl_generator: "Generator",
@@ -280,6 +281,7 @@ AL.I18N = {
     nav_my_home: "منزلي",
     current_bill: "كشف الحساب الحالي",
     history_12m: "سجل الاستهلاك والفوترة لـ ١٢ شهراً",
+    owner_chart_12m: "المفوتر مقابل المحصّل — سجل ١٢ شهراً (USD)",
 
     // AI Timeline & Labels
     tl_generator: "المولد",
